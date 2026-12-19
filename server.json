@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.crierbase/mcp",
+  "title": "Crierbase",
+  "description": "Open US public bids with extracted requirements and alerts, plus who bid, for how much, who won.",
+  "version": "0.1.0",
+  "websiteUrl": "https://crierbase.com/data-api?utm_source=mcp-registry&utm_medium=directory",
+  "repository": {
+    "url": "https://github.com/crierbase/crierbase-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/crierbase/crierbase-mcp/main/assets/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.crierbase.com/mcp"
+    }
+  ]
+}
