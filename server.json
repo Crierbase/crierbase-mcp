@@ -6,12 +6,12 @@
   "version": "0.1.0",
   "websiteUrl": "https://crierbase.com/data-api?utm_source=mcp-registry&utm_medium=directory",
   "repository": {
-    "url": "https://github.com/crierbase/crierbase-mcp",
+    "url": "https://github.com/Crierbase/crierbase-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/crierbase/crierbase-mcp/main/assets/logo-512.png",
+      "src": "https://raw.githubusercontent.com/Crierbase/crierbase-mcp/main/assets/logo-512.png",
       "mimeType": "image/png",
       "sizes": ["512x512"]
     }
